@@ -1,0 +1,25 @@
+[
+    {
+      "id": 1,
+      "nombre": "Zapatillas",
+      "precio": 150,
+      "imagen": "/images/zapatillas.jpg",
+      "destacado": true,
+      "detalle": "Calzado moderno y súper cómodo para andar todos los días",
+      "stock": 5
+    },
+    {
+      "id": 2,
+      "nombre": "Remera",
+      "precio": 50,
+      "imagen": "/images/remera.webp",
+      "destacado": false
+    },
+    {
+      "id": 3,
+      "nombre": "Gorra",
+      "precio": 30,
+      "imagen": "/images/gorra.jpg",
+      "destacado": true
+    }
+]
